@@ -92,7 +92,7 @@ const case1Reports: ReportImage[] = [
     hospital: "S H Medical Centre Heart Institute, Kottayam",
     date: "04/09/2023",
     metrics: "EF: 32% (Up from 20%) | SV: 48 ml | FS: 15%",
-    caption: "Discharge echo verified by Dr. Jose Chacko Cherackal MD, MRCP(UK) showing 60% relative EF increase.",
+    caption: "Discharge echo verified by Consultant Cardiologist at S H Medical Centre showing 60% relative EF increase.",
   },
 ];
 
@@ -146,7 +146,7 @@ const case3Reports: ReportImage[] = [
     hospital: "Caritas Heart Institute, Kottayam",
     date: "10/03/2025",
     metrics: "EF: 33% (Up from 23%) | SV: 58 ml | In 23 Days",
-    caption: "Rapid reverse remodeling verified by Dr. Joby K Thomas MD, DM: EF rose 10 points in just 23 days.",
+    caption: "Rapid reverse remodeling verified by Consultant Cardiologist at Caritas Heart Institute: EF rose 10 points in just 23 days.",
   },
 ];
 
@@ -624,7 +624,7 @@ export default function LowEjectionFractionPage() {
                 <div className="bg-white rounded-2xl border border-[#DBCFA8] p-4 shadow-xs space-y-3">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-[#517B32] uppercase tracking-wider">
-                      Case 01 • Mr. A. R. (52/M)
+                      Case 01 • Mr. Aug*** Raj*** (52/M)
                     </span>
                     <span className="text-[11px] font-semibold text-[#66371B] bg-[#F7F1E1] px-2 py-0.5 rounded-full border border-[#DBCFA8]">
                       5 Weeks
@@ -659,7 +659,7 @@ export default function LowEjectionFractionPage() {
                 <div className="bg-white rounded-2xl border border-[#DBCFA8] p-4 shadow-xs space-y-3">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-[#517B32] uppercase tracking-wider">
-                      Case 02 • Mr. P. V. (46/M)
+                      Case 02 • Mr. Pra*** V*** (46/M)
                     </span>
                     <span className="text-[11px] font-semibold text-[#66371B] bg-[#F7F1E1] px-2 py-0.5 rounded-full border border-[#DBCFA8]">
                       12 Weeks
@@ -694,7 +694,7 @@ export default function LowEjectionFractionPage() {
                 <div className="bg-white rounded-2xl border border-[#DBCFA8] p-4 shadow-xs space-y-3">
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-bold text-[#517B32] uppercase tracking-wider">
-                      Case 03 • Mr. G. P. (57/M)
+                      Case 03 • Mr. Gan*** Pat*** (57/M)
                     </span>
                     <span className="text-[11px] font-semibold text-[#517B32] bg-[#517B32]/10 px-2 py-0.5 rounded-full border border-[#517B32]/30">
                       Rapid: 23 Days
@@ -753,7 +753,7 @@ export default function LowEjectionFractionPage() {
                     <tbody className="divide-y divide-[#DBCFA8]/60 text-[#402816]">
                       <tr className="hover:bg-[#F7F1E1]/40 transition-colors">
                         <td className="py-4 px-4 font-medium">
-                          Case 1: Mr. A. R.
+                          Case 1: Mr. Aug*** Raj***
                           <span className="block text-xs text-[#81754B] font-normal">52 Yrs / Male</span>
                         </td>
                         <td className="py-4 px-4 text-xs">Dilated Cardiomyopathy, Biventricular Congestive Failure, Anasarca</td>
@@ -765,7 +765,7 @@ export default function LowEjectionFractionPage() {
                       </tr>
                       <tr className="hover:bg-[#F7F1E1]/40 transition-colors">
                         <td className="py-4 px-4 font-medium">
-                          Case 2: Mr. P. V.
+                          Case 2: Mr. Pra*** V***
                           <span className="block text-xs text-[#81754B] font-normal">46-47 Yrs / Male</span>
                         </td>
                         <td className="py-4 px-4 text-xs">Ischemic Cardiomyopathy (LAD), LV Apical Aneurysm, Severe Systolic Dysfunction</td>
@@ -777,7 +777,7 @@ export default function LowEjectionFractionPage() {
                       </tr>
                       <tr className="hover:bg-[#F7F1E1]/40 transition-colors">
                         <td className="py-4 px-4 font-medium">
-                          Case 3: Mr. G. P.
+                          Case 3: Mr. Gan*** Pat***
                           <span className="block text-xs text-[#81754B] font-normal">57 Yrs / Male</span>
                         </td>
                         <td className="py-4 px-4 text-xs">Dilated Cardiomyopathy, Global Hypokinesia, Moderate-Severe MR, Moderate PAH</td>
@@ -828,7 +828,7 @@ export default function LowEjectionFractionPage() {
                       <User className="h-3.5 w-3.5 text-[#517B32]" /> Patient Demographics
                     </span>
                     <p className="text-[#81754B]">
-                      52-Year-Old Male (Mr. A. R.), presented with severe congestive symptoms and acute functional decline.
+                      52-Year-Old Male (Mr. Aug*** Raj***), presented with severe congestive symptoms and acute functional decline.
                     </p>
                   </div>
                   <div className="bg-[#F7F1E1]/50 p-3.5 sm:p-4 rounded-xl border border-[#DBCFA8]/60">
@@ -886,7 +886,7 @@ export default function LowEjectionFractionPage() {
                       <strong>2-Week Intermediate Echo (16/08/2023, Caritas Heart Institute):</strong> Within just two weeks of starting therapy, repeat echocardiography confirmed an early gain from 20% to <strong>25% EF</strong>, with stroke volume measuring 38 ml.
                     </li>
                     <li>
-                      <strong>Discharge Echo (04/09/2023, S H Medical Centre Heart Institute):</strong> Conducted by Consultant Cardiologist Dr. Jose Chacko Cherackal MD, MRCP(UK), the discharge echocardiogram confirmed an improvement of EF to <strong>32%</strong> (a 60% relative increase), fractional shortening rising to 15%, and stroke volume improving to 48 ml.
+                      <strong>Discharge Echo (04/09/2023, S H Medical Centre Heart Institute):</strong> Conducted by Consultant Cardiologist at S H Medical Centre, the discharge echocardiogram confirmed an improvement of EF to <strong>32%</strong> (a 60% relative increase), fractional shortening rising to 15%, and stroke volume improving to 48 ml.
                     </li>
                     <li>
                       <strong>Symptom Resolution:</strong> Complete disappearance of leg edema and ascites, normalized breathing without orthopnea, SpO2 consistently holding at 98–100%, and regained ability to walk comfortably without shortness of breath.
@@ -899,7 +899,7 @@ export default function LowEjectionFractionPage() {
                     <FileText className="h-4 w-4 text-[#517B32]" />
                     Original Diagnostic & Echocardiogram Reports (Tap to Expand & Zoom):
                   </h4>
-                  <CaseStudyReportGallery reports={case1Reports} activeCaseLabel="Case 1 (Mr. A. R., 52/M)" />
+                  <CaseStudyReportGallery reports={case1Reports} activeCaseLabel="Case 1 (Mr. Aug*** Raj***, 52/M)" />
                 </div>
               </article>
 
@@ -939,7 +939,7 @@ export default function LowEjectionFractionPage() {
                       <User className="h-3.5 w-3.5 text-[#517B32]" /> Patient Demographics
                     </span>
                     <p className="text-[#81754B]">
-                      46-Year-Old Male (Mr. P. V.), history of myocardial infarction with persistent low contractile output.
+                      46-Year-Old Male (Mr. Pra*** V***), history of myocardial infarction with persistent low contractile output.
                     </p>
                   </div>
                   <div className="bg-[#F7F1E1]/50 p-3.5 sm:p-4 rounded-xl border border-[#DBCFA8]/60">
@@ -994,7 +994,7 @@ export default function LowEjectionFractionPage() {
                     <FileText className="h-4 w-4 text-[#517B32]" />
                     Original Diagnostic & Daily Monitoring Reports (Tap to Expand & Zoom):
                   </h4>
-                  <CaseStudyReportGallery reports={case2Reports} activeCaseLabel="Case 2 (Mr. P. V., 46/M)" />
+                  <CaseStudyReportGallery reports={case2Reports} activeCaseLabel="Case 2 (Mr. Pra*** V***, 46/M)" />
                 </div>
               </article>
 
@@ -1034,7 +1034,7 @@ export default function LowEjectionFractionPage() {
                       <User className="h-3.5 w-3.5 text-[#517B32]" /> Patient Demographics
                     </span>
                     <p className="text-[#81754B]">
-                      57-Year-Old Male (Mr. G. P.), admitted with severe dilated cardiomyopathy and exertional dyspnea.
+                      57-Year-Old Male (Mr. Gan*** Pat***), admitted with severe dilated cardiomyopathy and exertional dyspnea.
                     </p>
                   </div>
                   <div className="bg-[#F7F1E1]/50 p-3.5 sm:p-4 rounded-xl border border-[#DBCFA8]/60">
@@ -1074,7 +1074,7 @@ export default function LowEjectionFractionPage() {
                     Repeat Echocardiogram After 23 Days (10 March 2025):
                   </h4>
                   <p>
-                    A repeat echocardiogram conducted at the same facility (Caritas Heart Institute) by Consultant Cardiologist Dr. Joby K Thomas, MD, DM on 10 March 2025 documented:
+                    A repeat echocardiogram conducted at the same facility (Caritas Heart Institute) by Consultant Cardiologist on 10 March 2025 documented:
                   </p>
                   <ul className="list-disc pl-5 sm:pl-6 space-y-1.5">
                     <li>
@@ -1100,7 +1100,7 @@ export default function LowEjectionFractionPage() {
                     <FileText className="h-4 w-4 text-[#517B32]" />
                     Original Diagnostic & Laboratory Reports (Tap to Expand & Zoom):
                   </h4>
-                  <CaseStudyReportGallery reports={case3Reports} activeCaseLabel="Case 3 (Mr. G. P., 57/M)" />
+                  <CaseStudyReportGallery reports={case3Reports} activeCaseLabel="Case 3 (Mr. Gan*** Pat***, 57/M)" />
                 </div>
               </article>
 
