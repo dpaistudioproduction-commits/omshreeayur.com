@@ -146,7 +146,7 @@ const case3Reports: ReportImage[] = [
     hospital: "Caritas Heart Institute, Kottayam",
     date: "10/03/2025",
     metrics: "EF: 33% (Up from 23%) | SV: 58 ml | In 23 Days",
-    caption: "Rapid reverse remodeling verified by Consultant Cardiologist at Caritas Heart Institute: EF rose 10 points in just 23 days.",
+    caption: "Rapid reverse remodeling verified by Consultant Cardiologist at Caritas Heart Institute: EF achieved a +43.5% relative increase (+10% absolute gain) in just 23 days.",
   },
 ];
 
@@ -707,7 +707,7 @@ export default function LowEjectionFractionPage() {
                       <span className="text-xl font-bold text-red-700">23%</span>
                     </div>
                     <div className="flex flex-col items-center px-2">
-                      <span className="text-[10px] font-bold text-[#517B32]">+10% Absolute</span>
+                      <span className="text-[10px] font-bold text-[#517B32]">+43.5% Gain</span>
                       <MoveRight className="h-4 w-4 text-[#517B32]" />
                     </div>
                     <div className="text-center">
@@ -783,7 +783,7 @@ export default function LowEjectionFractionPage() {
                         <td className="py-4 px-4 text-xs">Dilated Cardiomyopathy, Global Hypokinesia, Moderate-Severe MR, Moderate PAH</td>
                         <td className="py-4 px-4 font-bold text-red-700 bg-red-50/50">23%</td>
                         <td className="py-4 px-4 font-bold text-emerald-800 bg-emerald-50/50">33%</td>
-                        <td className="py-4 px-4 font-semibold text-[#517B32]">+10% Absolute Gain (SV: 44ml → 58ml)</td>
+                        <td className="py-4 px-4 font-semibold text-[#517B32]">+43.5% Relative Gain (+10% Absolute, SV: 44ml → 58ml)</td>
                         <td className="py-4 px-4 text-xs">23 Days</td>
                         <td className="py-4 px-4 text-xs">Caritas Heart Institute (Pre & Post)</td>
                       </tr>
@@ -1050,7 +1050,7 @@ export default function LowEjectionFractionPage() {
                       <Calendar className="h-3.5 w-3.5 text-[#517B32]" /> Rapid Recovery
                     </span>
                     <p className="text-[#81754B]">
-                      Echocardiograms repeated at the same cardiac facility just 23 days apart confirmed an absolute 10% EF rise.
+                      Echocardiograms repeated at the same cardiac facility just 23 days apart confirmed a +43.5% relative increase (+10% absolute EF rise).
                     </p>
                   </div>
                 </div>
@@ -1078,7 +1078,7 @@ export default function LowEjectionFractionPage() {
                   </p>
                   <ul className="list-disc pl-5 sm:pl-6 space-y-1.5">
                     <li>
-                      <strong>Ejection Fraction improved to 33%</strong> (an absolute gain of 10 points in only 23 days).
+                      <strong>Ejection Fraction improved to 33%</strong> (a +43.5% relative increase / +10% absolute gain in only 23 days).
                     </li>
                     <li>
                       <strong>Fractional Shortening rose from 11% to 16%</strong>, demonstrating improved contractile mechanics.
