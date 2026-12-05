@@ -57,30 +57,53 @@ export function Header() {
       {/* =========================================================================
           TIER 1: TOP UTILITY BAR (Slim Dark Natural-Green Bar - Accessible Contrast)
           ========================================================================= */}
-      <div className="w-full h-9 bg-[#3D5F26] text-white text-[11px] font-medium tracking-wider py-1.5 border-b border-[#6F9940]/40">
-        <div className="w-full px-4 sm:px-6 xl:px-8 max-w-[1720px] mx-auto flex justify-between sm:justify-end items-center h-full gap-3 sm:gap-6 lg:gap-8">
+      <div className="w-full min-h-9 bg-[#3D5F26] text-white text-[11px] font-medium tracking-wider py-1.5 border-b border-[#6F9940]/40">
+        <div className="w-full px-4 sm:px-6 xl:px-8 max-w-[1720px] mx-auto flex flex-col md:flex-row justify-between md:justify-end items-center gap-1 md:gap-4 lg:gap-7">
           {/* Location & Hours */}
-          <div className="flex items-center gap-3 sm:gap-6">
+          <div className="w-full md:w-auto flex justify-between md:justify-start items-center gap-3 md:gap-5 lg:gap-7">
             <span className="flex items-center gap-1.5 text-white font-medium truncate">
               <MapPin className="h-3.5 w-3.5 text-[#E3D8C1] shrink-0" />
-              <span className="hidden sm:inline">VAYALA P.O., KOTTAYAM, KERALA</span>
-              <span className="sm:hidden">KOTTAYAM, KERALA</span>
+              <span className="hidden lg:inline">VAYALA P.O., KOTTAYAM, KERALA</span>
+              <span className="lg:hidden">KOTTAYAM, KERALA</span>
             </span>
-            <span className="hidden md:flex items-center gap-1.5 text-[#E3D8C1]">
+
+            <span className="hidden md:flex items-center gap-1.5 text-[#E3D8C1] whitespace-nowrap">
               <Clock className="h-3.5 w-3.5 text-[#E3D8C1] shrink-0" />
-              <span>MON–SUN (09:00 AM – 06:00 PM)</span>
+              <span className="hidden xl:inline">
+                Monday – Saturday: 9:00 AM – 5:00 PM | Sunday: 9:00 AM – 1:00 PM
+              </span>
+              <span className="xl:hidden">
+                Mon–Sat: 9:00 AM – 5:00 PM | Sun: 9:00 AM – 1:00 PM
+              </span>
+            </span>
+
+            {/* Mobile International Patient Action */}
+            <Link
+              href="/international-patients"
+              className="md:hidden flex items-center gap-1.5 text-white hover:text-[#E3D8C1] transition-colors font-bold uppercase tracking-wider text-[10.5px] sm:text-[11px] shrink-0"
+            >
+              <Globe className="h-3.5 w-3.5 text-[#E3D8C1] shrink-0" />
+              <span className="hidden sm:inline">INTERNATIONAL PATIENT ENQUIRY</span>
+              <span className="sm:hidden">INTERNATIONAL</span>
+            </Link>
+          </div>
+
+          {/* Mobile Business Hours Row */}
+          <div className="w-full md:hidden flex items-center justify-center gap-1.5 text-[#E3D8C1] text-[10px] sm:text-[10.5px] pt-1 border-t border-white/10">
+            <Clock className="h-3 w-3 text-[#E3D8C1] shrink-0" />
+            <span className="whitespace-nowrap">
+              Mon–Sat: 9:00 AM – 5:00 PM | Sun: 9:00 AM – 1:00 PM
             </span>
           </div>
 
-          {/* International Patient Action */}
-          <div className="flex items-center shrink-0">
+          {/* Desktop International Patient Action */}
+          <div className="hidden md:flex items-center shrink-0">
             <Link
               href="/international-patients"
-              className="flex items-center gap-1.5 text-white hover:text-[#E3D8C1] transition-colors font-bold uppercase tracking-wider text-[10.5px] sm:text-[11px]"
+              className="flex items-center gap-1.5 text-white hover:text-[#E3D8C1] transition-colors font-bold uppercase tracking-wider text-[11px] whitespace-nowrap"
             >
               <Globe className="h-3.5 w-3.5 text-[#E3D8C1] shrink-0" />
-              <span className="hidden xs:inline sm:inline">INTERNATIONAL PATIENT ENQUIRY</span>
-              <span className="xs:hidden">INTERNATIONAL</span>
+              <span>INTERNATIONAL PATIENT ENQUIRY</span>
             </Link>
           </div>
         </div>
@@ -343,6 +366,16 @@ export function Header() {
                       <a href="tel:+914822229435" className="py-2 px-1 bg-white border border-[#DBCFA8] rounded-xl text-[#66371B] font-medium hover:border-[#3D5F26] transition-colors">
                         Landline: 04822 229435
                       </a>
+                    </div>
+                    <div className="mt-1 p-3 rounded-xl bg-white/70 border border-[#DBCFA8] text-xs text-[#66371B] space-y-1">
+                      <div className="flex items-center gap-1.5 font-bold text-[#3D5F26]">
+                        <Clock className="h-3.5 w-3.5 shrink-0" />
+                        <span>Hospital Hours</span>
+                      </div>
+                      <p className="text-[11px] leading-relaxed">
+                        <span className="font-semibold">Monday – Saturday:</span> 9:00 AM – 5:00 PM<br />
+                        <span className="font-semibold">Sunday:</span> 9:00 AM – 1:00 PM
+                      </p>
                     </div>
                   </div>
                 </nav>
