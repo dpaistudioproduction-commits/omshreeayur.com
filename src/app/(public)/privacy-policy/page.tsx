@@ -5,6 +5,9 @@ import { ArrowRight, ShieldCheck } from "lucide-react";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: "Privacy policy and patient data protection disclosures for Omshree Sidha Hospital.",
+  alternates: {
+    canonical: "/privacy-policy",
+  },
 };
 
 export default function PrivacyPolicyPage() {

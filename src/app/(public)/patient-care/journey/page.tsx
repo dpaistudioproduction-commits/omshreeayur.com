@@ -6,6 +6,9 @@ import { ClipboardList, Stethoscope, FileText, Activity, HeartPulse, ShieldAlert
 export const metadata: Metadata = {
   title: "The Patient Journey",
   description: "Understand the step-by-step process of Ayurvedic healing at Omshree Sidha Hospital, from assessment to treatment.",
+  alternates: {
+    canonical: "/patient-care/journey",
+  },
 };
 
 export default function PatientJourneyPage() {

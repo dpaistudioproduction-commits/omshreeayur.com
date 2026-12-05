@@ -5,6 +5,11 @@ import { AnalyticsScripts } from "@/components/analytics/AnalyticsScripts";
 import { GlobalConversionTracker } from "@/components/analytics/GlobalConversionTracker";
 import { HeatmapTracker } from "@/components/analytics/HeatmapTracker";
 import { MobileActionBar } from "@/components/layout/MobileActionBar";
+import {
+  SchemaMarkup,
+  generateLocalBusinessSchema,
+  generateMedicalOrganizationSchema,
+} from "@/components/seo/SchemaMarkup";
 
 export const metadata: Metadata = {
   title: {
@@ -12,9 +17,6 @@ export const metadata: Metadata = {
     default: "Omshree Sidha Hospital | Multi-Speciality Ayurveda Hospital in Kerala",
   },
   description: "Authentic multi-speciality Ayurvedic hospital in Vayala, Kottayam, Kerala. Established in 1880, offering specialized inpatient clinical care for cardiovascular, hepatic, gastrointestinal, and chronic ailments.",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     title: "Omshree Sidha Hospital | Multi-Speciality Ayurveda Hospital in Kerala",
     description: "Authentic multi-speciality Ayurvedic hospital in Vayala, Kottayam, Kerala. Established in 1880, offering specialized inpatient clinical care for cardiovascular, hepatic, gastrointestinal, and chronic ailments.",
@@ -43,6 +45,8 @@ export default function PublicLayout({
 }>) {
   return (
     <>
+      <SchemaMarkup schema={generateMedicalOrganizationSchema()} />
+      <SchemaMarkup schema={generateLocalBusinessSchema()} />
       <AnalyticsScripts />
       <GlobalConversionTracker />
       <HeatmapTracker />

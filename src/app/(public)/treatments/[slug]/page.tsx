@@ -295,7 +295,7 @@ export default async function TreatmentPage({ params }: Props) {
                             For advanced hepatic conditions, including liver cirrhosis, we provide comprehensive, long-term Ayurvedic management protocols. Our focus is on halting disease progression, reducing fluid retention, and profoundly supporting liver cellular regeneration.
                           </p>
                           <Button
-                            render={<Link href="/conditions/hepatic/liver-cirrhosis" />}
+                            render={<Link href="/treatments/liver-cirrhosis" />}
                             variant="secondary"
                             size="lg"
                             className="px-8 font-bold shadow-lg"

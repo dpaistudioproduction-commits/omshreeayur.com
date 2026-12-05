@@ -570,10 +570,10 @@ export default function LiverCirrhosisBlogPage() {
                 <p>
                   To explore our clinical services or discuss your case, visit our{" "}
                   <Link
-                    href="/conditions/hepatic/liver-cirrhosis"
+                    href="/treatments/liver-cirrhosis"
                     className="text-[#517B32] font-semibold underline hover:text-[#6F9940]"
                   >
-                    Liver Cirrhosis Condition Guide
+                    Liver Cirrhosis Treatment Guide
                   </Link>{" "}
                   or{" "}
                   <Link
@@ -706,15 +706,6 @@ export default function LiverCirrhosisBlogPage() {
                     Related Clinical Resources
                   </h3>
                   <ul className="space-y-3 text-sm">
-                    <li>
-                      <Link
-                        href="/conditions/hepatic/liver-cirrhosis"
-                        className="text-[#66371B] hover:text-[#517B32] transition-colors flex items-start gap-2 font-medium"
-                      >
-                        <ArrowRight className="w-4 h-4 text-[#517B32] shrink-0 mt-0.5" />
-                        <span>Liver Cirrhosis Condition Guide</span>
-                      </Link>
-                    </li>
                     <li>
                       <Link
                         href="/treatments/liver-cirrhosis"

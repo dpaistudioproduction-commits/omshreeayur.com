@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -9,6 +10,12 @@ import { SectionHeading } from "@/components/editorial/SectionHeading";
 import { SpecialityList } from "@/components/editorial/SpecialityList";
 import { PharmacyEditorial } from "@/components/editorial/PharmacyEditorial";
 import { BRAND_ASSETS } from "@/lib/brand-assets";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+};
 
 export default function HomePage() {
   const jsonLd = {

@@ -8,6 +8,9 @@ import { MessageCircle, ArrowRight, CheckCircle2, Activity, HeartPulse, AlertTri
 export const metadata: Metadata = {
   title: "Heart Disease & Blocks",
   description: "Understanding the difference between coronary artery blockage and electrical heart block. Learn about causes, symptoms, and diagnosis.",
+  alternates: {
+    canonical: "/conditions/cardiovascular/heart-disease-and-blocks",
+  },
 };
 
 export default function HeartDiseaseAndBlocksPage() {

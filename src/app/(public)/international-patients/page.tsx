@@ -6,6 +6,9 @@ import { Plane, Calendar, Stethoscope, BedDouble, ArrowRight, MessageCircle } fr
 export const metadata: Metadata = {
   title: "International Patients",
   description: "A complete guide for international patients seeking authentic Ayurvedic treatment at Omshree Sidha Hospital in Kerala, India.",
+  alternates: {
+    canonical: "/international-patients",
+  },
 };
 
 export default function InternationalPatientsPage() {

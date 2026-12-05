@@ -6,6 +6,9 @@ import { Leaf, MapPin, Phone, MessageCircle, AlertCircle, ArrowRight } from "luc
 export const metadata: Metadata = {
   title: "Traditional Ayurveda & Classical Healing",
   description: "Understand the traditional Ayurvedic approach to health, disease management, and holistic healing at Omshree Sidha Hospital.",
+  alternates: {
+    canonical: "/ayurveda",
+  },
 };
 
 export default function AyurvedaHubPage() {

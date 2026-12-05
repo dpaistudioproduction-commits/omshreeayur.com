@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
@@ -57,29 +57,40 @@ type Props = {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category: categorySlug, condition: conditionSlug } = await params;
+  const category = conditionCategories.find(c => c.slug === categorySlug);
+  const condSummary = category?.conditions.find(c => c.slug === conditionSlug);
   const { condition } = getConditionData(categorySlug, conditionSlug);
   if (!condition) return { title: "Condition Not Found" };
 
   const cleanTitle = (condition.metaTitle || condition.name || '')
     .replace(/\s*\|\s*omshree\s*$/i, '')
     .trim();
+  const canonicalPath = condSummary?.treatmentSlug
+    ? `/treatments/${condSummary.treatmentSlug}`
+    : `/conditions/${categorySlug}/${conditionSlug}`;
   
   return {
     title: cleanTitle,
     description: condition.metaDescription,
     alternates: {
-      canonical: `/conditions/${categorySlug}/${conditionSlug}`,
+      canonical: canonicalPath,
     },
     openGraph: {
       title: `${cleanTitle} | Omshree Sidha Hospital`,
       description: condition.metaDescription,
-      url: `https://www.omshreeayur.com/conditions/${categorySlug}/${conditionSlug}`,
+      url: `https://www.omshreeayur.com${canonicalPath}`,
     },
   };
 }
 
 export default async function ConditionPage({ params }: Props) {
   const { category: categorySlug, condition: conditionSlug } = await params;
+  const matchedCategory = conditionCategories.find(c => c.slug === categorySlug);
+  const matchedSummary = matchedCategory?.conditions.find(c => c.slug === conditionSlug);
+  if (matchedSummary?.treatmentSlug) {
+    permanentRedirect(`/treatments/${matchedSummary.treatmentSlug}`);
+  }
+
   const { condition, category } = getConditionData(categorySlug, conditionSlug);
   
   if (!condition || !category) {
@@ -321,7 +332,10 @@ export default async function ConditionPage({ params }: Props) {
                         .filter(c => c.slug !== condition.slug)
                         .map(c => (
                         <li key={c.slug}>
-                          <Link href={`/conditions/${category.slug}/${c.slug}`} className="text-[#517B32] hover:text-[#6F9940] text-sm font-medium flex items-center gap-2">
+                          <Link
+                            href={c.treatmentSlug ? `/treatments/${c.treatmentSlug}` : `/conditions/${category.slug}/${c.slug}`}
+                            className="text-[#517B32] hover:text-[#6F9940] text-sm font-medium flex items-center gap-2"
+                          >
                             {c.name}
                           </Link>
                         </li>

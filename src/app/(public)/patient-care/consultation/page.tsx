@@ -12,6 +12,9 @@ import { Stethoscope, FileText, Activity, ClipboardList, ArrowRight, Video, Chec
 export const metadata: Metadata = {
   title: "Book an Ayurvedic Consultation",
   description: "Begin your healing journey with a professional Ayurvedic consultation at Omshree Sidha Hospital. Available in-person in Kerala or online.",
+  alternates: {
+    canonical: "/patient-care/consultation",
+  },
 };
 
 export default function ConsultationPage() {

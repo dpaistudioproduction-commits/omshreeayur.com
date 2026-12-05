@@ -5,6 +5,9 @@ import { ArrowLeft, Quote } from "lucide-react";
 export const metadata: Metadata = {
   title: "Migraine Treatment Success Story | Suja Sabu",
   description: "Watch Suja Sabu's inspiring video testimonial about her successful Ayurvedic treatment for migraine at Omshree Sidha Hospital.",
+  alternates: {
+    canonical: "/testimonials/suja-sabu",
+  },
 };
 
 export default function SujaSabuTestimonialPage() {

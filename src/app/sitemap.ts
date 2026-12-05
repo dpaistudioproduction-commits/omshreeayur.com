@@ -49,14 +49,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  // Map Individual Conditions
+  // Map Individual Conditions (exclude topics consolidated onto /treatments/ to avoid duplicates)
   const conditionRoutes = conditionCategories.flatMap(cat => 
-    cat.conditions.map(cond => ({
-      url: `${baseUrl}/conditions/${cat.slug}/${cond.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as const,
-      priority: 0.9,
-    }))
+    cat.conditions
+      .filter(cond => !cond.treatmentSlug)
+      .map(cond => ({
+        url: `${baseUrl}/conditions/${cat.slug}/${cond.slug}`,
+        lastModified: new Date(),
+        changeFrequency: 'weekly' as const,
+        priority: 0.9,
+      }))
   );
 
   // Map Therapies
@@ -67,17 +69,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  // Map Treatments (read dynamically)
+  // Map Treatments (read dynamically using canonical slug from JSON)
   const treatmentsDir = path.join(process.cwd(), 'src', 'data', 'treatments');
   const treatmentFiles = fs.existsSync(treatmentsDir) ? fs.readdirSync(treatmentsDir).filter(f => f.endsWith('.json')) : [];
-  const treatmentRoutes = treatmentFiles.map(file => {
-    const slug = file.replace('.json', '');
-    return {
+  const seenTreatmentSlugs = new Set<string>();
+  const treatmentRoutes = treatmentFiles.flatMap(file => {
+    const raw = fs.readFileSync(path.join(treatmentsDir, file), 'utf8');
+    const parsed = JSON.parse(raw) as { slug?: string };
+    const slug = parsed.slug || file.replace('.json', '');
+    if (seenTreatmentSlugs.has(slug)) return [];
+    seenTreatmentSlugs.add(slug);
+    return [{
       url: `${baseUrl}/treatments/${slug}`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
       priority: 0.9,
-    };
+    }];
   });
 
   // Map Blog Articles

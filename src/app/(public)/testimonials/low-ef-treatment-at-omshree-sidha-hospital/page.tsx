@@ -7,6 +7,9 @@ import { Quote, UserCircle, PlayCircle } from "lucide-react";
 export const metadata: Metadata = {
   title: "Patient Testimonial: Low Ejection Fraction",
   description: "Read about our patient's journey and successful recovery from Low Ejection Fraction (Low EF) with our Ayurvedic treatments.",
+  alternates: {
+    canonical: "/testimonials/low-ef-treatment-at-omshree-sidha-hospital",
+  },
 };
 
 export default function LowEFTestimonialPage() {

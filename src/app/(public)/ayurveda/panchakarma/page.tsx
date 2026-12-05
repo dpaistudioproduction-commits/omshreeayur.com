@@ -6,6 +6,9 @@ import { AlertCircle, ShieldAlert } from "lucide-react";
 export const metadata: Metadata = {
   title: "Understanding Panchakarma",
   description: "Learn about Panchakarma, the traditional Ayurvedic detoxification therapies, and how they are administered under strict clinical supervision.",
+  alternates: {
+    canonical: "/ayurveda/panchakarma",
+  },
 };
 
 export default function PanchakarmaPage() {

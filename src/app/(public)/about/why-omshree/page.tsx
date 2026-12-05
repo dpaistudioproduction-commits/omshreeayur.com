@@ -5,6 +5,9 @@ import { ShieldCheck, Leaf, Clock, MapPin } from "lucide-react";
 export const metadata: Metadata = {
   title: "Why Choose Us",
   description: "Discover the Omshree difference: GMP certified in-house pharmacy, 140+ years of clinical heritage, and dedicated 24-hour in-patient care in Kerala.",
+  alternates: {
+    canonical: "/about/why-omshree",
+  },
 };
 
 export default function WhyOmshreePage() {

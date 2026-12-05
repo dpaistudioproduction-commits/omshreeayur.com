@@ -14,15 +14,20 @@ export function SchemaMarkup({ schema }: { schema: Record<string, unknown> }) {
 export function generateMedicalOrganizationSchema() {
   return {
     "@context": "https://schema.org",
-    "@type": "MedicalOrganization",
+    "@type": ["MedicalOrganization", "Hospital"],
     "@id": "https://www.omshreeayur.com/#organization",
     "name": "Omshree Sidha Hospital",
-    "alternateName": "Omshree Ayurvedic Hospital",
-    "url": "https://www.omshreeayur.com",
+    "alternateName": "Multi-Speciality Ayurveda Hospital in Kerala",
+    "url": "https://www.omshreeayur.com/",
     "logo": "https://www.omshreeayur.com/images/logo/logo.webp",
     "image": "https://www.omshreeayur.com/images/campus/campus-exterior-omshree.webp",
     "foundingDate": "1880",
     "description": "Multi-speciality Ayurvedic Hospital & Research Centre in Vayala, Kottayam, Kerala. Established in 1880, specializing in cardiovascular, hepatic, gastrointestinal, and chronic disease management.",
+    "sameAs": [
+      "https://www.facebook.com/omshreesidha",
+      "https://www.instagram.com/omshreesidhahospital/",
+      "https://www.youtube.com/channel/UCmvXS_DQ4GWfzLYnF-ZYRvQ"
+    ],
     "medicalSpecialty": [
       "Ayurvedic Medicine",
       "Cardiovascular Medicine",
@@ -32,7 +37,7 @@ export function generateMedicalOrganizationSchema() {
     ],
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Vayala P.O.",
+      "streetAddress": "Vayala P.O",
       "addressLocality": "Kottayam",
       "addressRegion": "Kerala",
       "postalCode": "686587",
@@ -50,6 +55,53 @@ export function generateMedicalOrganizationSchema() {
         "telephone": "+91-4822-229434",
         "contactType": "reservations",
         "availableLanguage": ["en", "ml", "hi"]
+      }
+    ]
+  };
+}
+
+// Helper to generate the canonical LocalBusiness schema
+export function generateLocalBusinessSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://www.omshreeayur.com/#localbusiness",
+    "name": "Omshree Sidha Hospital",
+    "image": "https://www.omshreeayur.com/images/logo/logo.webp",
+    "url": "https://www.omshreeayur.com/",
+    "telephone": "+91 98469 92789",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Vayala P.O",
+      "addressLocality": "Kottayam",
+      "addressRegion": "Kerala",
+      "postalCode": "686587",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 9.721052745368185,
+      "longitude": 76.57437881349163
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "13:00"
       }
     ]
   };

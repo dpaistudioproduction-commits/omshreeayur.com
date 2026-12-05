@@ -7,6 +7,9 @@ import { ArrowRight, ClipboardList, Stethoscope, BedDouble, ShieldCheck, CreditC
 export const metadata: Metadata = {
   title: "Patient Care Overview",
   description: "Explore the patient care facilities, treatment journeys, and tariff details at Omshree Sidha Hospital.",
+  alternates: {
+    canonical: "/patient-care",
+  },
 };
 
 export default function PatientCareHubPage() {

@@ -127,12 +127,158 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/conditions/hepatic/liver-cirrhosis',
-        destination: '/conditions/liver/liver-cirrhosis',
+        destination: '/treatments/liver-cirrhosis',
         permanent: true,
       },
       {
         source: '/conditions/hepatic',
         destination: '/conditions/liver',
+        permanent: true,
+      },
+      // Consolidated Duplicate Condition -> Authoritative Treatment Redirects
+      {
+        source: '/conditions/cardiovascular/blood-pressure',
+        destination: '/treatments/blood-pressure',
+        permanent: true,
+      },
+      {
+        source: '/conditions/cardiovascular/cholesterol',
+        destination: '/treatments/cholesterol',
+        permanent: true,
+      },
+      {
+        source: '/conditions/liver/fatty-liver',
+        destination: '/treatments/fatty-liver',
+        permanent: true,
+      },
+      {
+        source: '/conditions/liver/hepatitis',
+        destination: '/treatments/hepatitis-a-jaundice-b-and-c',
+        permanent: true,
+      },
+      {
+        source: '/conditions/liver/liver-cirrhosis',
+        destination: '/treatments/liver-cirrhosis',
+        permanent: true,
+      },
+      {
+        source: '/conditions/gastrointestinal/ibs',
+        destination: '/treatments/irritable-bowel-syndrome-ibs',
+        permanent: true,
+      },
+      {
+        source: '/conditions/gastrointestinal/crohns-disease',
+        destination: '/treatments/crohns-disease-inflammatory-bowel-disease-ibd',
+        permanent: true,
+      },
+      {
+        source: '/treatments/crohns-disease',
+        destination: '/treatments/crohns-disease-inflammatory-bowel-disease-ibd',
+        permanent: true,
+      },
+      {
+        source: '/conditions/gastrointestinal/ulcerative-colitis',
+        destination: '/treatments/ulcerative-colitis',
+        permanent: true,
+      },
+      {
+        source: '/conditions/gastrointestinal/acidity',
+        destination: '/treatments/acidity',
+        permanent: true,
+      },
+      {
+        source: '/conditions/gastrointestinal/piles',
+        destination: '/treatments/piles',
+        permanent: true,
+      },
+      {
+        source: '/conditions/gastrointestinal/fistula',
+        destination: '/treatments/fistula',
+        permanent: true,
+      },
+      {
+        source: '/conditions/neurological/stroke',
+        destination: '/treatments/strokeparalysiscva',
+        permanent: true,
+      },
+      {
+        source: '/conditions/neurological/paralysis',
+        destination: '/treatments/strokeparalysiscva',
+        permanent: true,
+      },
+      {
+        source: '/conditions/neurological/migraine',
+        destination: '/treatments/migraine',
+        permanent: true,
+      },
+      {
+        source: '/conditions/neurological/vertigo',
+        destination: '/treatments/vertigo',
+        permanent: true,
+      },
+      {
+        source: '/conditions/musculoskeletal/osteoarthritis-knee-pain',
+        destination: '/treatments/osteoarthritis-knee-pain',
+        permanent: true,
+      },
+      {
+        source: '/conditions/musculoskeletal/rheumatoid-arthritis',
+        destination: '/treatments/rheumatoid-arthritis',
+        permanent: true,
+      },
+      {
+        source: '/conditions/musculoskeletal/cervical-lumbar-spondylosis',
+        destination: '/treatments/cervical-lumbar-spondylosis',
+        permanent: true,
+      },
+      {
+        source: '/conditions/musculoskeletal/sciatica',
+        destination: '/treatments/sciatica',
+        permanent: true,
+      },
+      {
+        source: '/conditions/musculoskeletal/ankylosing-spondylitis',
+        destination: '/treatments/ankylosing-spondylitis',
+        permanent: true,
+      },
+      {
+        source: '/conditions/respiratory/asthma-treatment',
+        destination: '/treatments/asthma-treatment',
+        permanent: true,
+      },
+      {
+        source: '/conditions/respiratory/copd-chronic-obstructive-pulmonary-disease',
+        destination: '/treatments/copd-chronic-obstructive-pulmonary-disease',
+        permanent: true,
+      },
+      {
+        source: '/conditions/respiratory/sinusitis-treatment',
+        destination: '/treatments/sinusitis-treatment',
+        permanent: true,
+      },
+      {
+        source: '/conditions/respiratory/sneezing-treatment',
+        destination: '/treatments/sneezing-treatment',
+        permanent: true,
+      },
+      {
+        source: '/conditions/skin/psoriasis',
+        destination: '/treatments/psoriasis',
+        permanent: true,
+      },
+      {
+        source: '/conditions/skin/eczema',
+        destination: '/treatments/eczema',
+        permanent: true,
+      },
+      {
+        source: '/conditions/skin/vitiligo',
+        destination: '/treatments/vitiligo',
+        permanent: true,
+      },
+      {
+        source: '/conditions/skin/dandruff',
+        destination: '/treatments/dandruff',
         permanent: true,
       },
       {

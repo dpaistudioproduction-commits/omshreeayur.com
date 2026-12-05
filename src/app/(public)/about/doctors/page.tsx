@@ -7,6 +7,9 @@ import { BRAND_ASSETS } from "@/lib/brand-assets";
 export const metadata: Metadata = {
   title: "Our Doctors & Specialists",
   description: "Meet the verified Ayurvedic physicians at Omshree Sidha Hospital, combining traditional lineage with rigorous modern Ayurvedic (BAMS) qualifications.",
+  alternates: {
+    canonical: "/about/doctors",
+  },
 };
 
 export default function DoctorsPage() {

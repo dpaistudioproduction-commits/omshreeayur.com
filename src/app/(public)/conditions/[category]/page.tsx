@@ -101,7 +101,19 @@ export default async function CategoryPage({ params }: Props) {
                 <CardContent className="p-10 flex flex-col flex-1">
                   <h3 className="font-heading font-normal text-3xl text-[#66371B] mb-4">{cond.name}</h3>
                   <p className="text-[#81754B] mb-8 flex-1 text-lg font-light leading-relaxed">{cond.heroDescription}</p>
-                  <Button render={<Link href={`/conditions/${category.slug}/${cond.slug}`} />} variant="link" className="self-start mt-auto hover:no-underline">
+                  <Button
+                    render={
+                      <Link
+                        href={
+                          cond.treatmentSlug
+                            ? `/treatments/${cond.treatmentSlug}`
+                            : `/conditions/${category.slug}/${cond.slug}`
+                        }
+                      />
+                    }
+                    variant="link"
+                    className="self-start mt-auto hover:no-underline"
+                  >
                     Learn More <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
                 </CardContent>

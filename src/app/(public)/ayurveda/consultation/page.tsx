@@ -6,6 +6,9 @@ import { AlertCircle, ClipboardList, Stethoscope, FileText, UserCheck, Activity,
 export const metadata: Metadata = {
   title: "The Ayurvedic Consultation",
   description: "Understand the detailed Ayurvedic consultation process at Omshree Sidha Hospital, from initial enquiry to personalized treatment planning.",
+  alternates: {
+    canonical: "/ayurveda/consultation",
+  },
 };
 
 export default function ConsultationPage() {

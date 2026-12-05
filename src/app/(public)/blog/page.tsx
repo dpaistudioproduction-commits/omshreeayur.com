@@ -5,6 +5,9 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Blog",
   description: "Read our latest articles and insights on Ayurveda, heart health, migraines, and holistic treatments at Omshree Sidha Hospital.",
+  alternates: {
+    canonical: "/blog",
+  },
 };
 
 export default function BlogIndexPage() {

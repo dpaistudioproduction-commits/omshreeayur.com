@@ -26,12 +26,14 @@ export const cardiovascularCategory: ConditionCategory = {
       slug: "blood-pressure",
       name: "Blood Pressure",
       heroDescription: "Supportive management of hypertension and hypotension through Ayurveda.",
+      treatmentSlug: "blood-pressure",
     },
     {
       id: "cholesterol",
       slug: "cholesterol",
       name: "Cholesterol Management",
       heroDescription: "Metabolic regulation to maintain healthy lipid levels naturally.",
+      treatmentSlug: "cholesterol",
     }
   ],
   faqs: [
@@ -64,18 +66,21 @@ export const liverCategory: ConditionCategory = {
       slug: "fatty-liver",
       name: "Fatty Liver",
       heroDescription: "Ayurvedic management of hepatic steatosis through metabolic correction and detoxification.",
+      treatmentSlug: "fatty-liver",
     },
     {
       id: "hepatitis",
       slug: "hepatitis",
       name: "Hepatitis",
       heroDescription: "Supportive Ayurvedic care focusing on reducing liver inflammation and restoring balance.",
+      treatmentSlug: "hepatitis-a-jaundice-b-and-c",
     },
     {
       id: "liver-cirrhosis",
       slug: "liver-cirrhosis",
       name: "Liver Cirrhosis",
       heroDescription: "Individualized Ayurvedic care to support liver function and improve quality of life.",
+      treatmentSlug: "liver-cirrhosis",
     }
   ],
   faqs: [
@@ -104,36 +109,42 @@ export const gastrointestinalCategory: ConditionCategory = {
       slug: "ibs",
       name: "IBS (Irritable Bowel Syndrome)",
       heroDescription: "Ayurvedic regulation of bowel function and correction of digestive fire.",
+      treatmentSlug: "irritable-bowel-syndrome-ibs",
     },
     {
       id: "crohns-disease",
       slug: "crohns-disease",
       name: "Crohn's Disease",
       heroDescription: "Supportive management for intestinal inflammation and auto-immune digestive concerns.",
+      treatmentSlug: "crohns-disease-inflammatory-bowel-disease-ibd",
     },
     {
       id: "ulcerative-colitis",
       slug: "ulcerative-colitis",
       name: "Ulcerative Colitis",
       heroDescription: "Ayurvedic care targeting colon inflammation and restoring mucosal health.",
+      treatmentSlug: "ulcerative-colitis",
     },
     {
       id: "acidity",
       slug: "acidity",
       name: "Acidity & GERD",
       heroDescription: "Natural pacification of excess Pitta to manage acid reflux and heartburn.",
+      treatmentSlug: "acidity",
     },
     {
       id: "piles",
       slug: "piles",
       name: "Piles (Hemorrhoids)",
       heroDescription: "Ayurvedic management of hemorrhoids through diet, medicine, and localized therapies.",
+      treatmentSlug: "piles",
     },
     {
       id: "fistula",
       slug: "fistula",
       name: "Fistula",
       heroDescription: "Traditional Ayurvedic interventions, including Ksharasutra, for fistula management.",
+      treatmentSlug: "fistula",
     }
   ],
   faqs: [
@@ -221,12 +232,14 @@ export const neurologicalCategory: ConditionCategory = {
       slug: "stroke",
       name: "Stroke Rehabilitation",
       heroDescription: "Integrative Ayurvedic post-acute stroke neuro-rehabilitation to regain motor control, improve mobility, and reduce spasticity.",
+      treatmentSlug: "strokeparalysiscva",
     },
     {
       id: "paralysis",
       slug: "paralysis",
       name: "Paralysis (Pakshaghata)",
       heroDescription: "Classical Ayurvedic therapies designed to stimulate neuromuscular pathways, rebuild muscle tone, and restore functional independence.",
+      treatmentSlug: "strokeparalysiscva",
     },
     {
       id: "mnd",
@@ -239,12 +252,14 @@ export const neurologicalCategory: ConditionCategory = {
       slug: "migraine",
       name: "Migraine",
       heroDescription: "Targeted Ayurvedic protocols combining Shirodhara, Nasyam, and herbal formulations to calm neurovascular inflammation.",
+      treatmentSlug: "migraine",
     },
     {
       id: "vertigo",
       slug: "vertigo",
       name: "Vertigo (Bhrama)",
       heroDescription: "Ayurvedic approaches to address vestibular imbalance, dizziness, and related cervical tension through customized therapies.",
+      treatmentSlug: "vertigo",
     }
   ],
   faqs: [
@@ -285,30 +300,35 @@ export const musculoskeletalCategory: ConditionCategory = {
       slug: "osteoarthritis-knee-pain",
       name: "Osteoarthritis (Sandhivata / Knee Pain)",
       heroDescription: "Specialized Ayurvedic protocols utilizing Elakizhi, Janu Basti, and herbal lepam to reduce joint inflammation, lubricate cartilage, and restore ease of movement.",
+      treatmentSlug: "osteoarthritis-knee-pain",
     },
     {
       id: "rheumatoid-arthritis",
       slug: "rheumatoid-arthritis",
       name: "Rheumatoid Arthritis (Amavata)",
       heroDescription: "Integrative management targeting digestive Agni, eliminating systemic Ama toxins, and relieving chronic joint stiffness and inflammation.",
+      treatmentSlug: "rheumatoid-arthritis",
     },
     {
       id: "spondylosis",
       slug: "cervical-lumbar-spondylosis",
       name: "Cervical & Lumbar Spondylosis",
       heroDescription: "Targeted spinal therapies including Kati Basti, Greeva Basti, and Kizhi to decompress paraspinal nerves, ease muscular spasm, and nourish intervertebral discs.",
+      treatmentSlug: "cervical-lumbar-spondylosis",
     },
     {
       id: "sciatica",
       slug: "sciatica",
       name: "Sciatica (Gridhrasi & Disc Bulge)",
       heroDescription: "Conservative neuro-musculoskeletal care combining warm medicated oil pooling, herbal fomentation, and gentle tractive therapies to relieve radiating leg pain.",
+      treatmentSlug: "sciatica",
     },
     {
       id: "ankylosing-spondylitis",
       slug: "ankylosing-spondylitis",
       name: "Ankylosing Spondylitis",
       heroDescription: "Long-term supportive therapies designed to preserve spinal mobility, reduce enthesitis, and alleviate chronic sacroiliac and back stiffness.",
+      treatmentSlug: "ankylosing-spondylitis",
     }
   ],
   faqs: [
@@ -349,24 +369,28 @@ export const respiratoryCategory: ConditionCategory = {
       slug: "asthma-treatment",
       name: "Bronchial Asthma (Tamaka Swasa)",
       heroDescription: "Personalized Ayurvedic protocols aimed at reducing airway hyper-reactivity, liquefying thick phlegm, and easing nocturnal breathlessness.",
+      treatmentSlug: "asthma-treatment",
     },
     {
       id: "copd",
       slug: "copd-chronic-obstructive-pulmonary-disease",
       name: "Chronic Obstructive Pulmonary Disease (COPD)",
       heroDescription: "Supportive Ayurvedic pulmonary rehabilitation focusing on mucociliary clearance, diaphragmatic breathing ease, and stamina enhancement.",
+      treatmentSlug: "copd-chronic-obstructive-pulmonary-disease",
     },
     {
       id: "sinusitis",
       slug: "sinusitis-treatment",
       name: "Chronic Sinusitis (Dushta Pratishyaya)",
       heroDescription: "Targeted Ayurvedic therapies including Nasyam, herbal steam inhalation, and anti-inflammatory Lepams to relieve facial pressure and drain blocked sinuses.",
+      treatmentSlug: "sinusitis-treatment",
     },
     {
       id: "allergic-rhinitis",
       slug: "sneezing-treatment",
       name: "Allergic Rhinitis & Frequent Sneezing",
       heroDescription: "Constitutional therapy to balance Prana Vata and Kapha, strengthen upper respiratory mucosal resistance, and reduce sensitivity to environmental triggers.",
+      treatmentSlug: "sneezing-treatment",
     }
   ],
   faqs: [
@@ -407,24 +431,28 @@ export const skinCategory: ConditionCategory = {
       slug: "psoriasis",
       name: "Psoriasis (Kitibha / Ekakushta)",
       heroDescription: "Comprehensive Ayurvedic protocols utilizing Takradhara, Kashaya Dhara, and blood-purifying herbal formulations to soothe scaly plaques, relieve itching, and support long-term remission.",
+      treatmentSlug: "psoriasis",
     },
     {
       id: "eczema",
       slug: "eczema",
       name: "Eczema / Atopic Dermatitis (Vicharchika)",
       heroDescription: "Gentle therapies focusing on skin barrier restoration, Pitta pacification, and herbal Lepams to calm chronic redness, oozing, and intense pruritus.",
+      treatmentSlug: "eczema",
     },
     {
       id: "vitiligo",
       slug: "vitiligo",
       name: "Vitiligo (Shvitra / Kilasa)",
       heroDescription: "Supportive Ayurvedic management addressing metabolic Agni, liver function, and specialized topical herbal applications to encourage natural skin repigmentation.",
+      treatmentSlug: "vitiligo",
     },
     {
       id: "chronic-dermatitis",
       slug: "dandruff",
       name: "Chronic Scalp Dermatitis & Scaling",
       heroDescription: "Targeted head therapies including Shirodhara with medicated buttermilk, anti-fungal herbal washes, and medicated oils to normalize scalp health.",
+      treatmentSlug: "dandruff",
     }
   ],
   faqs: [

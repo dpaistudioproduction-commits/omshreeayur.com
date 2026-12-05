@@ -12,11 +12,11 @@ export const therapies: TherapyData[] = [
     whoMayNeed: "Patients experiencing Vata imbalances, joint pain, stress, neurological fatigue, or those undergoing a comprehensive detoxification program.",
     suitabilityNote: "Abhyanga is generally safe but is contraindicated during high fever, acute indigestion, or certain severe inflammatory conditions. Its suitability depends entirely on a doctor's assessment.",
     relatedTreatments: [
-      { name: "Heart Disease & Cardiomyopathy", slug: "heart-disease" }
+      { name: "Heart Disease & Cardiomyopathy", slug: "heart-disease" },
+      { name: "Fatty Liver", slug: "fatty-liver" }
     ],
     relatedConditions: [
-      { name: "Low Ejection Fraction", slug: "low-ejection-fraction", categorySlug: "cardiovascular" },
-      { name: "Fatty Liver", slug: "fatty-liver", categorySlug: "liver" }
+      { name: "Low Ejection Fraction", slug: "low-ejection-fraction", categorySlug: "cardiovascular" }
     ],
     seoTitle: "Abhyanga Ayurvedic Massage in Kerala | Omshree Sidha Hospital",
     seoDescription: "Learn about Abhyanga, the traditional Ayurvedic therapeutic oil massage offered as part of clinical care at Omshree Sidha Hospital.",
@@ -33,11 +33,11 @@ export const therapies: TherapyData[] = [
     whoMayNeed: "Patients with conditions like cardiomyopathy, low ejection fraction, palpitations, or those recovering from severe emotional or physical stress affecting the chest.",
     suitabilityNote: "While highly beneficial, it is only administered after a careful evaluation of the patient's cardiac stability and overall strength.",
     relatedTreatments: [
-      { name: "Heart Disease & Cardiomyopathy", slug: "heart-disease" }
+      { name: "Heart Disease & Cardiomyopathy", slug: "heart-disease" },
+      { name: "Blood Pressure", slug: "blood-pressure" }
     ],
     relatedConditions: [
-      { name: "Low Ejection Fraction", slug: "low-ejection-fraction", categorySlug: "cardiovascular" },
-      { name: "Blood Pressure", slug: "blood-pressure", categorySlug: "cardiovascular" }
+      { name: "Low Ejection Fraction", slug: "low-ejection-fraction", categorySlug: "cardiovascular" }
     ],
     seoTitle: "Hrid Basti Ayurvedic Treatment for Heart | Omshree Sidha Hospital",
     seoDescription: "Discover Hrid Basti, an authentic Ayurvedic therapy for strengthening heart muscles and relieving stress, available at Omshree Sidha Hospital, Kerala.",
@@ -70,11 +70,10 @@ export const therapies: TherapyData[] = [
     whoMayNeed: "Patients dealing with high blood pressure, sleep disorders, chronic headaches, or severe psychological stress.",
     suitabilityNote: "The choice of liquid (oil vs. buttermilk) is critical and depends strictly on the physician's assessment of the patient's Dosha imbalance.",
     relatedTreatments: [
-      { name: "Heart Disease & Cardiomyopathy", slug: "heart-disease" }
+      { name: "Heart Disease & Cardiomyopathy", slug: "heart-disease" },
+      { name: "Blood Pressure", slug: "blood-pressure" }
     ],
-    relatedConditions: [
-      { name: "Blood Pressure", slug: "blood-pressure", categorySlug: "cardiovascular" }
-    ],
+    relatedConditions: [],
     seoTitle: "Shirodhara Treatment in Kerala | Omshree Sidha Hospital",
     seoDescription: "Learn about Shirodhara, a powerful Ayurvedic therapy for stress, insomnia, and hypertension, carefully administered at Omshree Sidha Hospital.",
     heroImage: "/images/shirodhara_hero.png"
@@ -89,11 +88,11 @@ export const therapies: TherapyData[] = [
     whyIncluded: "It is a foundational treatment for chronic skin diseases, severe gastrointestinal disorders, metabolic issues, and liver dysfunction.",
     whoMayNeed: "Patients with hyperacidity, jaundice, chronic skin conditions (like psoriasis), or metabolic toxemia.",
     suitabilityNote: "Virechana is a rigorous clinical procedure that requires the patient to have sufficient physical strength (Bala). It is strictly monitored by a physician.",
-    relatedTreatments: [],
-    relatedConditions: [
-      { name: "Acidity & GERD", slug: "acidity", categorySlug: "gastrointestinal" },
-      { name: "Fatty Liver", slug: "fatty-liver", categorySlug: "liver" }
+    relatedTreatments: [
+      { name: "Acidity & GERD", slug: "acidity" },
+      { name: "Fatty Liver", slug: "fatty-liver" }
     ],
+    relatedConditions: [],
     seoTitle: "Virechana Panchakarma Therapy | Omshree Sidha Hospital",
     seoDescription: "Virechana is a core Panchakarma purification therapy used for Pitta and liver disorders. Read about its clinical application at Omshree Sidha Hospital.",
     heroImage: "/images/therapies/virechana.webp"

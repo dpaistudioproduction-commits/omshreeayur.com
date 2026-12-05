@@ -27,13 +27,21 @@ export interface Condition {
   needsVerification?: boolean;
 }
 
+export interface ConditionCategorySummary {
+  id: string;
+  slug: string;
+  name: string;
+  heroDescription: string;
+  treatmentSlug?: string;
+}
+
 export interface ConditionCategory {
   id: string;
   slug: string;
   name: string;
   description: string;
   ayurvedicPerspective: string;
-  conditions: Pick<Condition, 'id' | 'slug' | 'name' | 'heroDescription'>[];
+  conditions: ConditionCategorySummary[];
   faqs: ConditionFAQ[];
   metaTitle: string;
   metaDescription: string;

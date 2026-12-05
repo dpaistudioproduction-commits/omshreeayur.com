@@ -5,6 +5,9 @@ import { ArrowRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Terms and Conditions",
   description: "Terms and conditions for Omshree Sidha Hospital's website and services.",
+  alternates: {
+    canonical: "/terms-and-conditions",
+  },
 };
 
 export default function TermsAndConditionsPage() {

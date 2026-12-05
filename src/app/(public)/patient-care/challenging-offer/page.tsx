@@ -6,6 +6,9 @@ import { ShieldAlert, AlertTriangle } from "lucide-react";
 export const metadata: Metadata = {
   title: "The Challenging Offer",
   description: "Read the terms and conditions of Omshree Sidha Hospital's results-based 'Challenging Offer' for select chronic conditions.",
+  alternates: {
+    canonical: "/patient-care/challenging-offer",
+  },
 };
 
 export default function ChallengingOfferPage() {

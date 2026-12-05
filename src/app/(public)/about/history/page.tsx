@@ -6,6 +6,9 @@ import { Info } from "lucide-react";
 export const metadata: Metadata = {
   title: "Hospital History & Heritage",
   description: "Discover the 140+ year heritage of Omshree Sidha Hospital, founded in the 1880s by Sri Kochukutty Vaidhyar in Vayala, Kerala.",
+  alternates: {
+    canonical: "/about/history",
+  },
 };
 
 export default function HistoryPage() {

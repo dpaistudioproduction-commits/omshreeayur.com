@@ -7,6 +7,9 @@ import { MapPin, ArrowRight, Info, CheckCircle2 } from "lucide-react";
 export const metadata: Metadata = {
   title: "About Us",
   description: "Learn about Omshree Sidha Hospital, a premier Ayurvedic institution in Kottayam, Kerala, offering clinical disease management and traditional healing.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutMasterPage() {
